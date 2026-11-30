@@ -43,14 +43,3 @@ export default defineConfig(async ({ command, isPreview }) => {
 ```
 
 With `strictPort: true`, Vite fails to start if another process claims the selected port before Vite can bind to it.
-
-## Publishing
-
-```sh
-npm ci
-npm run check
-npm pack --dry-run
-npm publish
-```
-
-The `prepack` script builds the JavaScript and TypeScript declarations for the tarball. The package uses public access as configured in `publishConfig`.
