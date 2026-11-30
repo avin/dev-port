@@ -20,7 +20,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "check": "npm run build && node --test",
-    "prepack": "npm run build"
+    "prepack": "npm run check"
   },
   "devDependencies": {
     "@types/node": "^22.20.7",
